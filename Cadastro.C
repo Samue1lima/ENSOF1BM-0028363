@@ -1,3 +1,5 @@
+//Desafio feito pelo professor Hudson
+
 #include <stdio.h>
 #include <string.h>
 
@@ -95,12 +97,12 @@ int main() {
             int idBusca;
             int indiceEncontrado = -1;
 
-            printf("Digite o ID do cliente que deseja excluir: ");
+            printf("Digite o ID do cliente: ");
             if (scanf("%d", &idBusca) != 1) {
                 scanf("%*s");
                 idBusca = -1;
             }
-            getchar(); // limpar o ENTER que sobrou do scanf
+            getchar();
 
             for (int i = 0; i < total; i++) {
                 if (clientes[i].id == idBusca) {
@@ -110,13 +112,13 @@ int main() {
             }
 
             if (indiceEncontrado == -1) {
-                printf("Cliente nao encontrado.\n");
+                printf("ID nao encontrado.\n");
             } else {
                 for (int i = indiceEncontrado; i < total - 1; i++) {
                     clientes[i] = clientes[i + 1];
                 }
                 total--;
-                printf("Cliente excluido com sucesso.\n");
+                printf("excluido.\n");
             }
         }
 
